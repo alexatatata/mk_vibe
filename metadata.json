@@ -1,0 +1,6 @@
+{
+  "name": "Вайбкодинг: Твори с ИИ",
+  "description": "Современный лендинг для курса по созданию сайтов и AI-проектов с помощью нейросетей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
